@@ -4,5 +4,6 @@
   {"id":"s003","name":"Silencio","type":"Instant","rarity":"Rare","cost":2,"description":"Bloquea que el rival cante Truco por 1 ronda.","effect_kind":"block_truco","params":{"rounds":1}},
   {"id":"s004","name":"Ancla","type":"Equip","rarity":"Uncommon","cost":1,"description":"Aumenta el valor de una carta tuya en +1 durante 1 ronda.","effect_kind":"buff_card_value","params":{"amount":1}},
   {"id":"s005","name":"Falsa Seña","type":"Instant","rarity":"Rare","cost":2,"description":"Forza al rival a mostrar la carta jugada esta ronda.","effect_kind":"force_reveal_played_card","params":{}},
-  {"id":"s006","name":"Joker Temporal","type":"Instant","rarity":"Epic","cost":3,"description":"Convierte una carta tuya en fuerza máxima por 1 ronda.","effect_kind":"force_max_strength","params":{}}
+  {"id":"s006","name":"Joker Temporal","type":"Instant","rarity":"Epic","cost":3,"description":"Convierte una carta tuya en fuerza máxima por 1 ronda.","effect_kind":"force_max_strength","params":{}},
+    {"id":"s007","name":"Cambio de Mano","type":"Instant","rarity":"Epic","cost":3,"description":"Intercambia tu mano completa con la del rival.","effect_kind":"swap_hands","params":{}}
 ]
